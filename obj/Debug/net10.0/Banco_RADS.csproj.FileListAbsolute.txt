@@ -1,0 +1,14 @@
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\bin\Debug\net10.0\Banco_RADS.exe
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\bin\Debug\net10.0\Banco_RADS.deps.json
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\bin\Debug\net10.0\Banco_RADS.runtimeconfig.json
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\bin\Debug\net10.0\Banco_RADS.dll
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\bin\Debug\net10.0\Banco_RADS.pdb
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\obj\Debug\net10.0\Banco_RADS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\obj\Debug\net10.0\Banco_RADS.AssemblyInfoInputs.cache
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\obj\Debug\net10.0\Banco_RADS.AssemblyInfo.cs
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\obj\Debug\net10.0\Banco_RADS.csproj.CoreCompileInputs.cache
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\obj\Debug\net10.0\Banco_RADS.dll
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\obj\Debug\net10.0\refint\Banco_RADS.dll
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\obj\Debug\net10.0\Banco_RADS.pdb
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\obj\Debug\net10.0\Banco_RADS.genruntimeconfig.cache
+C:\Users\014.449880\source\repos\Banco_RADS\Banco_RADS\obj\Debug\net10.0\ref\Banco_RADS.dll
